@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Balaio Serrano · Utilidades para o dia a dia</title>
+<meta name="description" content="Balaio Serrano: utilidades para o dia a dia, com entrega para todo o Brasil. A loja está em construção.">
+<link rel="icon" href="img/icone-32x32.png" sizes="32x32">
+<link rel="apple-touch-icon" href="img/icone-180x180.png">
+<meta property="og:title" content="Balaio Serrano · Utilidades para o dia a dia">
+<meta property="og:description" content="A loja está em construção. Utilidades para o dia a dia, com entrega para todo o Brasil.">
+<meta property="og:image" content="img/icone-512x512.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --salvia: #7E9479;
+    --serra: #566A57;
+    --mostarda: #D6A93E;
+    --creme: #E9E3D5;
+    --creme-claro: #F4F0E7;
+    --grafite: #2E3A2F;
+    --cinza: #5d675e;
+    --texto-claro: #F1ECE1;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: "Plus Jakarta Sans", system-ui, sans-serif;
+    color: var(--grafite);
+    background: var(--creme-claro);
+    line-height: 1.6;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+  }
+  main { flex: 1; }
+  a { color: inherit; }
+  .miolo { max-width: 760px; margin: 0 auto; padding: 0 24px; }
+
+  /* Topo */
+  header {
+    background: var(--salvia);
+    color: var(--texto-claro);
+    text-align: center;
+    padding: 48px 24px 88px;
+    position: relative;
+  }
+  header::after { /* serra no pé do topo */
+    content: "";
+    position: absolute; left: 0; right: 0; bottom: -1px; height: 48px;
+    background: var(--creme-claro);
+    clip-path: polygon(0 100%, 0 70%, 12% 30%, 22% 60%, 34% 10%, 47% 55%, 58% 25%, 70% 65%, 82% 20%, 92% 50%, 100% 35%, 100% 100%);
+  }
+  header img { width: min(280px, 66vw); height: auto; display: block; margin: 0 auto; }
+  .fita {
+    display: inline-block;
+    background: var(--mostarda);
+    color: var(--grafite);
+    font-weight: 800;
+    font-size: .78rem;
+    letter-spacing: .12em;
+    text-transform: uppercase;
+    padding: 6px 14px;
+    border-radius: 4px;
+    transform: rotate(-2deg);
+    margin-bottom: 18px;
+  }
+  header p.chamada {
+    font-size: clamp(1.1rem, 2.6vw, 1.3rem);
+    font-weight: 500;
+    max-width: 520px;
+    margin: 0 auto;
+  }
+
+  section { padding: 56px 0; }
+  h2 {
+    font-size: clamp(1.4rem, 3.4vw, 1.8rem);
+    font-weight: 800;
+    letter-spacing: -0.02em;
+    color: var(--serra);
+    margin-bottom: 12px;
+  }
+  p.texto { color: var(--grafite); max-width: 36em; }
+  p.texto + p.texto { margin-top: 12px; }
+
+  /* Onde achar */
+  #canais { background: var(--creme); }
+  .canais { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-top: 20px; }
+  @media (max-width: 560px) { .canais { grid-template-columns: 1fr; } }
+  .canal {
+    display: flex; justify-content: space-between; align-items: center; gap: 12px;
+    background: #fff;
+    border-radius: 14px;
+    padding: 16px 20px;
+    text-decoration: none;
+    font-weight: 700;
+    border: 2px solid transparent;
+    transition: border-color .15s ease;
+  }
+  a.canal:hover { border-color: var(--salvia); }
+  .canal small { font-weight: 500; color: var(--cinza); font-size: .85rem; }
+  .canal.em-breve { background: rgba(255,255,255,.5); color: var(--cinza); }
+  .canal.em-breve small { color: #a9812a; font-weight: 700; text-transform: uppercase; letter-spacing: .06em; font-size: .72rem; }
+
+  footer {
+    background: var(--serra);
+    color: var(--texto-claro);
+    padding: 32px 24px;
+    font-size: .9rem;
+    text-align: center;
+  }
+  footer p + p { margin-top: 4px; opacity: .85; }
+</style>
+</head>
+<body>
+
+<header>
+  <img src="img/balaio-serrano-empilhada-negativo.svg" alt="Balaio Serrano">
+  <span class="fita">Em construção</span>
+  <p class="chamada">Utilidades para o dia a dia, com entrega para todo o Brasil.</p>
+</header>
+
+<main>
+  <section>
+    <div class="miolo">
+      <h2>Estamos montando o balaio</h2>
+      <p class="texto">A Balaio Serrano é uma loja online de coisas úteis para a casa e para a rotina. Neste momento estamos conversando com fornecedores e escolhendo os primeiros produtos.</p>
+      <p class="texto">Logo a loja abre no Mercado Livre e na Shopee. Enquanto isso, acompanha a gente nas redes ou manda um oi no WhatsApp.</p>
+    </div>
+  </section>
+
+  <section id="canais">
+    <div class="miolo">
+      <h2>Onde achar a gente</h2>
+      <div class="canais">
+        <!-- quando a loja abrir em cada canal: trocar o div por <a class="canal" href="..."> e tirar o "em breve" -->
+        <div class="canal em-breve">Mercado Livre <small>em breve</small></div>
+        <div class="canal em-breve">Shopee <small>em breve</small></div>
+        <a class="canal" href="https://www.instagram.com/balaioserrano/" target="_blank" rel="noopener">Instagram <small>@balaioserrano</small></a>
+        <a class="canal" href="https://www.tiktok.com/@balaioserrano" target="_blank" rel="noopener">TikTok <small>@balaioserrano</small></a>
+        <a class="canal" href="https://wa.me/5527995053081" target="_blank" rel="noopener">WhatsApp <small>(27) 99505-3081</small></a>
+        <a class="canal" href="mailto:balaioserrano@gmail.com">E-mail <small>balaioserrano@gmail.com</small></a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <p>Balaio Serrano</p>
+  <p>CNPJ 70.109.502/0001-30</p>
+</footer>
+
+</body>
+</html>
